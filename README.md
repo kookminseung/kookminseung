@@ -33,19 +33,17 @@ Semiconductor Fabrication Process, Manufacturing Data Analysis, Anomaly Detectio
 
 ### Capstone Design Project | 2026  
 **CPRD: Cross-Predictive Reverse Distillation for Multimodal Industrial Anomaly Detectiong**
-- Assisted with code execution
-- Preprocessed datasets and summarized experimental results
+***Capstone Design Project Contents***
+- Reflected the project title and core topic on CPRD-based multimodal industrial anomaly detection.
+- Summarized the use of RGB images and Surface Normal Maps to detect both appearance defects and geometric defects.
+- Included key results such as validation on MVTec 3D-AD and Eyecandies, 45.0 FPS, 535 MB peak VRAM, and memory-bank-free inference.
 
----
-### Display Engineering Bootcamp Project | 2025  
-**Investigation of Se:TeOx Interlayer and Passivation Effects in Thin-Film Devices**
-- Investigated Se:TeOx interlayer and passivation effects.
-- Analyzed mobility, threshold voltage, SS, and on/off ratio.
+***Research Achievements***
+- Paper: CPRD: Cross-Predictive Reverse Distillation for Multimodal Industrial Anomaly Detection, submitted to WACV 2027 (Submission #22).
+- Software Copyright Registration: Cross-Predictive Reverse Distillation Based Anomaly Detection Framework, registered with the Korea Copyright Commission.
+- Patent Application: Cross-Predictive Reverse Distillation Based Multimodal Framework for Industrial Anomaly Detection, Reference No. R-2026-0588-KR-1, currently pending examination.
 
----
-
-### Advanced Materials Design | 2026  
-**Weakly Supervised Grain Boundary Segmentation from Optical Microscopy Images**
-- Performed grain boundary segmentation using scribble annotations.
-- Compared segmentation models including FCN, U-Net, and DeepLabv3+.
-
+***Individual / Team Research Paper List***
+- Listed the team paper submitted to WACV 2027 as the main research output of the capstone design project.
+- Reflected the research area of multimodal industrial anomaly detection, RGB–Surface Normal correspondence learning, and reverse distillation.
+- Connected the research paper with related team achievements, including software copyright registration and patent application.
