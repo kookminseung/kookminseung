@@ -33,17 +33,20 @@ Semiconductor Fabrication Process, Manufacturing Data Analysis, Anomaly Detectio
 
 ### Capstone Design Project | 2026  
 **CPRD: Cross-Predictive Reverse Distillation for Multimodal Industrial Anomaly Detectiong**
-***Capstone Design Project Contents***
-- Reflected the project title and core topic on CPRD-based multimodal industrial anomaly detection.
-- Summarized the use of RGB images and Surface Normal Maps to detect both appearance defects and geometric defects.
-- Included key results such as validation on MVTec 3D-AD and Eyecandies, 45.0 FPS, 535 MB peak VRAM, and memory-bank-free inference.
-
 ***Research Achievements***
 - Paper: CPRD: Cross-Predictive Reverse Distillation for Multimodal Industrial Anomaly Detection, submitted to WACV 2027 (Submission #22).
+- Authors: Dongwoo Kim, Jongpil Jeong, Minseok Kang, Minseung Kook, Yunkyung Na, Dongsun Lee.
 - Software Copyright Registration: Cross-Predictive Reverse Distillation Based Anomaly Detection Framework, registered with the Korea Copyright Commission.
-- Patent Application: Cross-Predictive Reverse Distillation Based Multimodal Framework for Industrial Anomaly Detection, Reference No. R-2026-0588-KR-1, currently pending examination.
+- Registration No.: C-2026-028000 / Registration Date: 2026.06.09 / Creators: Jongpil Jeong, Dongwoo Kim, Minseok Kang, Minseung Kook, Yunkyung Na, Dongsun Lee.
+- Patent Application: Cross-Predictive Reverse Distillation Based Multimodal Framework for Industrial Anomaly Detection.
+- Applicant: Sungkyunkwan University Industry-Academic Cooperation Foundation / Inventors: Jongpil Jeong, Dongwoo Kim, Minseok Kang, Minseung Kook, Yunkyung Na, Dongsun Lee / Reference No.: R-2026-0588-KR-1 / Status: Pending examination.
+
+***Capstone Design Project Contents***
+- Developed a CPRD-based multimodal industrial anomaly detection framework for manufacturing quality inspection using RGB images and Surface Normal Maps.
+- Designed a memory-bank-free distillation structure with RGB–geometry correspondence learning to detect both appearance defects and geometric defects.
+- Applied cross-modal reverse reconstruction and evaluated the proposed framework on MVTec 3D-AD and Eyecandies, achieving strong detection/localization performance with 45.0 FPS and 535 MB peak VRAM.
 
 ***Individual / Team Research Paper List***
-- Listed the team paper submitted to WACV 2027 as the main research output of the capstone design project.
-- Reflected the research area of multimodal industrial anomaly detection, RGB–Surface Normal correspondence learning, and reverse distillation.
-- Connected the research paper with related team achievements, including software copyright registration and patent application.
+- Individual Paper: Analyzed RD4AD, which proposes reverse distillation with a teacher encoder, student decoder, and one-class bottleneck embedding for unsupervised anomaly detection.
+- Team Paper: Reviewed CIF, a few-shot multimodal anomaly detection method using hypergraph-enhanced memory to capture structural commonality and reduce false positives.
+- Reflected how these research papers are connected to the capstone design project, including reverse distillation, memory-bank-related anomaly detection, multimodal industrial inspection, and anomaly localization.
